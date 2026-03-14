@@ -1,0 +1,32 @@
+# Haystack 2.x RAG Framework
+haystack-ai>=2.6.0
+
+# Haystack Integrations
+huggingface_hub>=0.27.0
+langfuse-haystack>=0.4.0
+
+# PDF Processing
+pypdf>=4.0.0
+
+# Language Processing (Sentence splitting)
+nltk>=3.8.1
+
+# Langfuse Tracing & Evaluation
+langfuse>=2.40.0
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# UI
+streamlit>=1.32.0
+
+# Utils
+tqdm>=4.66.0
+
+# (Document Parsers kaldırıldı)
+
+# (SPQ Dependencies kaldırıldı)
+# LangChain (Kıyaslama)
+langchain-groq>=0.1.0
+langchain-core>=0.1.0
+jinja2>=3.1.0
